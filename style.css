@@ -55,7 +55,7 @@ body {
 
 .sidebar ul { list-style: none; }
 .sidebar ul li { font-size: .9rem; padding: .3rem 0; opacity: .9; }
-.sidebar ul li::before { content: '▸ '; color: var(--primary); }
+.sidebar ul li::before { content: '▸ '; color: var(#8E44AD); }
 
 /* ── Main content ── */
 .main {
